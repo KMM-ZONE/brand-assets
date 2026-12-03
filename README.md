@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/logo.svg" alt="KMM Zone Brand Assets Logo" width="140" />
+<img src="./assets/logo.svg" alt="Kmm Zone Brand Assets Logo" width="140" />
 
 # Brand Assets
 
-**Public brand assets for projects by [KMM Zone](https://kmm.zone)**
+**Public brand assets for projects by [Kmm Zone](https://kmm.zone)**
 
 [![Website](https://img.shields.io/badge/Website-kmm.zone-blue?style=flat-square)](https://kmm.zone)
 [![GitHub Org](https://img.shields.io/badge/GitHub-KMM--ZONE-181717?style=flat-square&logo=github)](https://github.com/KMM-ZONE)
@@ -17,7 +17,7 @@
 
 ## 📖 About
 
-This repository is the central home for the public brand assets of [KMM Zone](https://kmm.zone) and its public projects, including logos, icons, banners, and other visual resources.
+This repository is the central home for the public brand assets of [Kmm Zone](https://kmm.zone) and its public projects, including logos, icons, banners, and other visual resources.
 
 Everything here is hosted in one place so it can be easily referenced in READMEs, documentation, websites, and presentations.
 
@@ -75,7 +75,7 @@ Or download a single file by opening it on GitHub and clicking **Download raw fi
 
 ## 🎨 Guidelines
 
-- ✅ Use the assets to refer to, link, or showcase KMM Zone and its projects.
+- ✅ Use the assets to refer to, link, or showcase Kmm Zone and its projects.
 - ✅ Keep the original proportions. Do not stretch or distort logos.
 - ✅ Keep sufficient clear space around logos.
 - ❌ Do not modify, recolor, or add effects to logos.
@@ -83,11 +83,11 @@ Or download a single file by opening it on GitHub and clicking **Download raw fi
 
 ## 🤝 Contributing
 
-This repository is maintained by the KMM Zone team. If you spot an issue (outdated asset, broken file, wrong format), feel free to [open an issue](https://github.com/KMM-ZONE/brand-assets/issues).
+This repository is maintained by the Kmm Zone team. If you spot an issue (outdated asset, broken file, wrong format), feel free to [open an issue](https://github.com/KMM-ZONE/brand-assets/issues).
 
 ## 📄 License
 
-Unless stated otherwise, the assets in this repository are the property of **KMM Zone**. See the [LICENSE](./LICENSE) file for details on permitted use.
+Unless stated otherwise, the assets in this repository are the property of **Kmm Zone**. See the [LICENSE](./LICENSE) file for details on permitted use.
 
 ## 🔗 Links
 
@@ -98,6 +98,6 @@ Unless stated otherwise, the assets in this repository are the property of **KMM
 
 <div align="center">
 
-Made with ❤️ by [KMM Zone](https://kmm.zone)
+Made with ❤️ by [Kmm Zone](https://kmm.zone)
 
 </div>
